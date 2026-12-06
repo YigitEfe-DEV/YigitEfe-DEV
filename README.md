@@ -27,6 +27,7 @@ Most of my work is open source. I would rather ship a small tool that runs relia
 
 ## Projects
 
+- [**stellar-port**](https://github.com/YigitEfe-DEV/stellar-port) — Verified migration layer from Horizon to Stellar RPC: a Horizon-shaped REST and SSE facade over RPC, a codemod for Horizon clients, and parity checks against real Horizon responses.
 - [**chainpulse**](https://github.com/YigitEfe-DEV/chainpulse) — Multi-chain EVM gas price tracker CLI with EIP-1559 fee history and percentile priority-fee sampling; works without API keys.
 - [**TokenMaxxing**](https://github.com/YigitEfe-DEV/TokenMaxxing) — Repository intelligence and context optimization toolkit in Rust: duplicate detection, context compression, and prompt optimization.
 - [**btc-pulse**](https://github.com/YigitEfe-DEV/btc-pulse) — Real-time Bitcoin network monitor as a dependency-light CLI and TUI: mempool pulse, fee oracle, whale tracker, and network health.
@@ -38,12 +39,15 @@ Most of my work is open source. I would rather ship a small tool that runs relia
 - [**DevToolKit**](https://github.com/YigitEfe-DEV/DevToolKit) — All-in-one developer toolbox built with React and Vite: JSON utilities, generators, converters, and validators.
 - [**smart-to-do**](https://github.com/YigitEfe-DEV/smart-to-do) — LumaFlow, a React task workspace with local persistence, filtering, global search, and a statistics dashboard.
 - [**CalcSnake**](https://github.com/YigitEfe-DEV/CalcSnake) — Scientific calculator with memory registers, persistent history, and a hidden Snake game.
+- [**todo-app**](https://github.com/YigitEfe-DEV/todo-app) — Dependency-free todo list in plain HTML, CSS, and JavaScript: add, edit, filter, and count tasks, with localStorage persistence and no build step.
 - [**YigitEfe-DEV.github.io**](https://github.com/YigitEfe-DEV/YigitEfe-DEV.github.io) — Published build of my personal site, efeyigit.me, served through GitHub Pages.
 - [**YigitEfe-DEV**](https://github.com/YigitEfe-DEV/YigitEfe-DEV) — This profile repository: README, neural network animation, and the generator that produces it.
 - [**merkle-tree-visualizer**](https://github.com/YigitEfe-DEV/merkle-tree-visualizer) — Fork of berkturan-coder/merkle-tree-visualizer: builds Merkle trees and generates and verifies proofs.
 - [**skills**](https://github.com/YigitEfe-DEV/skills) — Fork of mattpocock/skills: a collection of agent skills for engineering workflows.
 - [**StickPick**](https://github.com/YigitEfe-DEV/StickPick) — Fork of AvishkarPatil/StickPick: converts Telegram stickers for WhatsApp.
 - [**awesome-n8n**](https://github.com/YigitEfe-DEV/awesome-n8n) — Fork of tysoncung/awesome-n8n: community nodes, templates, and hosting guides for n8n automation.
+- [**colab-dashboard**](https://github.com/YigitEfe-DEV/colab-dashboard) — Fork of mbilalbenli/colab-dashboard: Tauri and React desktop app that runs Google Colab GPU runtimes behind local OpenAI- and Anthropic-compatible routers.
+- [**laboratory**](https://github.com/YigitEfe-DEV/laboratory) — Fork of stellar/laboratory: Stellar Lab, the interactive toolkit for building, signing, simulating, and sharing Stellar transactions.
 
 ## Connect
 
