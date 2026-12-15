@@ -27,6 +27,7 @@ Most of my work is open source. I would rather ship a small tool that runs relia
 
 ## Projects
 
+- [**deadzones**](https://github.com/YigitEfe-DEV/deadzones) — Deadzone, an offline-payer settlement kit for Stellar: the customer's phone stays in airplane mode at the counter, signs once in person over camera-to-screen QR, and pays zero fee.
 - [**stellar-port**](https://github.com/YigitEfe-DEV/stellar-port) — Verified migration layer from Horizon to Stellar RPC: a Horizon-shaped REST and SSE facade over RPC, a codemod for Horizon clients, and parity checks against real Horizon responses.
 - [**chainpulse**](https://github.com/YigitEfe-DEV/chainpulse) — Multi-chain EVM gas price tracker CLI with EIP-1559 fee history and percentile priority-fee sampling; works without API keys.
 - [**TokenMaxxing**](https://github.com/YigitEfe-DEV/TokenMaxxing) — Repository intelligence and context optimization toolkit in Rust: duplicate detection, context compression, and prompt optimization.
@@ -48,6 +49,11 @@ Most of my work is open source. I would rather ship a small tool that runs relia
 - [**awesome-n8n**](https://github.com/YigitEfe-DEV/awesome-n8n) — Fork of tysoncung/awesome-n8n: community nodes, templates, and hosting guides for n8n automation.
 - [**colab-dashboard**](https://github.com/YigitEfe-DEV/colab-dashboard) — Fork of mbilalbenli/colab-dashboard: Tauri and React desktop app that runs Google Colab GPU runtimes behind local OpenAI- and Anthropic-compatible routers.
 - [**laboratory**](https://github.com/YigitEfe-DEV/laboratory) — Fork of stellar/laboratory: Stellar Lab, the interactive toolkit for building, signing, simulating, and sharing Stellar transactions.
+- [**cognee**](https://github.com/YigitEfe-DEV/cognee) — Fork of topoteretes/cognee: open-source AI memory platform that gives agents persistent long-term memory.
+- [**scrapy**](https://github.com/YigitEfe-DEV/scrapy) — Fork of scrapy/scrapy: fast, high-level web crawling and scraping framework for Python.
+- [**PyScrappy**](https://github.com/YigitEfe-DEV/PyScrappy) — Fork of mldsveda/PyScrappy: adaptive Python scraping toolkit and MCP server with self-healing selectors and LLM-ready output.
+- [**continue**](https://github.com/YigitEfe-DEV/continue) — Fork of continuedev/continue: open-source coding agent.
+- [**fastmcp**](https://github.com/YigitEfe-DEV/fastmcp) — Fork of PrefectHQ/fastmcp: the fast, Pythonic way to build MCP servers and clients.
 
 ## Connect
 
