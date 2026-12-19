@@ -3,8 +3,8 @@
 
 <p align="center">
   <img
-    src="assets/neural-network.svg"
-    alt="Animated neural network with four input neurons, two hidden layers, and two output neurons"
+    src="assets/samurai-duel.gif"
+    alt="Animated ASCII samurai duel"
     width="760"
   />
 </p>
