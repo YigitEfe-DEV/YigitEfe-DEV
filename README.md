@@ -3,9 +3,9 @@
 
 <p align="center">
   <img
-    src="assets/agether-intro.gif"
-    alt="Agether: an orbital line sweeps across a black background, then the AGETHER wordmark and the tagline Autonomous agents. Collective intelligence. appear"
-    width="100%"
+    src="assets/neural-network.svg"
+    alt="Animated neural network with four input neurons, two hidden layers, and two output neurons"
+    width="760"
   />
 </p>
 
