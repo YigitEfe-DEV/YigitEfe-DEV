@@ -1,58 +1,31 @@
 <h1 align="center">Yiğit Efe</h1>
-<p align="center"><b>Software Engineer</b> &nbsp;·&nbsp; AI Systems &nbsp;·&nbsp; Builder</p>
+<p align="center">Building developer tools, CLI applications, and systems-oriented software.</p>
 
 <p align="center">
-  <a href="https://github.com/AGETHER">
-    <img
-      src="assets/agether-hero.png"
-      alt="Agether: the A emblem with an orbital line, the AGETHER wordmark, and the tagline Autonomous agents. Collective intelligence."
-      width="100%"
-    />
-  </a>
+  <img
+    src="assets/agether-intro.gif"
+    alt="Agether: an orbital line sweeps across a black background, then the AGETHER wordmark and the tagline Autonomous agents. Collective intelligence. appear"
+    width="100%"
+  />
 </p>
 
-## About
+## About Me
 
-I build software that has to keep working after the demo: tools with clear interfaces, predictable behavior, and as few moving parts as the problem allows. Most of my work is open source.
+I build practical developer tools, CLI applications, and software focused on solving real engineering problems.
 
-- **AI systems and autonomous agents.** Agent coordination, context and token efficiency, and verifying what an agent actually executed.
-- **Developer tools and CLIs.** Small, dependency-light tools for repositories, networks, and day-to-day engineering work.
-- **Systems and infrastructure.** Rust and low-level networking: DNS-over-HTTPS resolution, TLS handling, and network monitoring.
-- **Blockchain and transaction intelligence.** Stellar and EVM tooling: transaction inspection, risk analysis, fee tracking, and Horizon-to-RPC migration.
-- **Practical engineering.** Clean architecture, maintainable code, and APIs that are hard to misuse.
+My interests span systems programming, blockchain infrastructure, network monitoring, and modern web development. I care about clean architecture, maintainable code, thoughtful APIs, and shipping software that actually works.
 
-## Selected Work
+Most of my work is open source. I would rather ship a small tool that runs reliably than a large project that exists only as a demonstration.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/YigitEfe-DEV/TokenMaxxing"><b>TokenMaxxing</b></a><br />
-      <sub>Rust &nbsp;·&nbsp; Open source</sub>
-      <p>LLM token optimization and context efficiency: duplicate detection, context compression, and prompt optimization.</p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/coreguard-global/CoreGuard"><b>CoreGuard</b></a><br />
-      <sub>JavaScript &nbsp;·&nbsp; Open source</sub>
-      <p>Execution verification and trust infrastructure: proves that what executed is what was authorized, with receipts a third party can verify offline.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <b>TxLens</b><br />
-      <sub>Python &nbsp;·&nbsp; Private repository</sub>
-      <p>Stellar transaction inspection and intelligence, built with CoreGuard around transaction understanding and execution trust.</p>
-    </td>
-    <td width="50%" valign="top">
-      <b>RightRoom</b><br />
-      <sub>TypeScript &nbsp;·&nbsp; Private repository</sub>
-      <p>Networking and event experience platform. The current repository is an interactive frontend demo.</p>
-    </td>
-  </tr>
-</table>
+## Technology Stack
 
-<details>
-<summary><b>All repositories</b> &nbsp;<sub>16 projects · 11 forks</sub></summary>
-<br />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cpython%2Crust%2Cbash%2Creact%2Cvite%2Chtml%2Ccss%2Cnodejs%2Cgit%2Cgithub%2Cdocker%2Cvscode&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cpython%2Crust%2Cbash%2Creact%2Cvite%2Chtml%2Ccss%2Cnodejs%2Cgit%2Cgithub%2Cdocker%2Cvscode&theme=light" />
+  <img src="https://skillicons.dev/icons?i=ts,js,python,rust,bash,react,vite,html,css,nodejs,git,github,docker,vscode" alt="TypeScript, JavaScript, Python, Rust, Bash, React, Vite, HTML, CSS, Node.js, Git, GitHub, Docker, VS Code" />
+</picture>
+
+## Projects
 
 - [**deadzones**](https://github.com/YigitEfe-DEV/deadzones) — Deadzone, an offline-payer settlement kit for Stellar: the customer's phone stays in airplane mode at the counter, signs once in person over camera-to-screen QR, and pays zero fee.
 - [**stellar-port**](https://github.com/YigitEfe-DEV/stellar-port) — Verified migration layer from Horizon to Stellar RPC: a Horizon-shaped REST and SSE facade over RPC, a codemod for Horizon clients, and parity checks against real Horizon responses.
@@ -69,10 +42,7 @@ I build software that has to keep working after the demo: tools with clear inter
 - [**CalcSnake**](https://github.com/YigitEfe-DEV/CalcSnake) — Scientific calculator with memory registers, persistent history, and a hidden Snake game.
 - [**todo-app**](https://github.com/YigitEfe-DEV/todo-app) — Dependency-free todo list in plain HTML, CSS, and JavaScript: add, edit, filter, and count tasks, with localStorage persistence and no build step.
 - [**YigitEfe-DEV.github.io**](https://github.com/YigitEfe-DEV/YigitEfe-DEV.github.io) — Published build of my personal site, efeyigit.me, served through GitHub Pages.
-- [**YigitEfe-DEV**](https://github.com/YigitEfe-DEV/YigitEfe-DEV) — This profile repository: README, the Agether hero image, and the script that renders it.
-
-**Forks**
-
+- [**YigitEfe-DEV**](https://github.com/YigitEfe-DEV/YigitEfe-DEV) — This profile repository: README, neural network animation, and the generator that produces it.
 - [**merkle-tree-visualizer**](https://github.com/YigitEfe-DEV/merkle-tree-visualizer) — Fork of berkturan-coder/merkle-tree-visualizer: builds Merkle trees and generates and verifies proofs.
 - [**skills**](https://github.com/YigitEfe-DEV/skills) — Fork of mattpocock/skills: a collection of agent skills for engineering workflows.
 - [**StickPick**](https://github.com/YigitEfe-DEV/StickPick) — Fork of AvishkarPatil/StickPick: converts Telegram stickers for WhatsApp.
@@ -85,33 +55,18 @@ I build software that has to keep working after the demo: tools with clear inter
 - [**continue**](https://github.com/YigitEfe-DEV/continue) — Fork of continuedev/continue: open-source coding agent.
 - [**fastmcp**](https://github.com/YigitEfe-DEV/fastmcp) — Fork of PrefectHQ/fastmcp: the fast, Pythonic way to build MCP servers and clients.
 
-</details>
-
-## Stack
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cpython%2Crust%2Cbash%2Creact%2Cvite%2Chtml%2Ccss%2Cnodejs%2Cgit%2Cgithub%2Cdocker%2Cvscode&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cpython%2Crust%2Cbash%2Creact%2Cvite%2Chtml%2Ccss%2Cnodejs%2Cgit%2Cgithub%2Cdocker%2Cvscode&theme=light" />
-  <img src="https://skillicons.dev/icons?i=ts,js,python,rust,bash,react,vite,html,css,nodejs,git,github,docker,vscode" alt="TypeScript, JavaScript, Python, Rust, Bash, React, Vite, HTML, CSS, Node.js, Git, GitHub, Docker, VS Code" />
-</picture>
-
-## On GitHub
-
-- **Organizations:** [AGETHER](https://github.com/AGETHER) &nbsp;·&nbsp; [CoreGuard Global](https://github.com/coreguard-global)
-- **Activity:** contribution history and achievements are on this profile, below and in the sidebar.
-
-## Contact
+## Connect
 
 <p align="left">
   <a href="https://www.linkedin.com/in/efe-yigit-kaya-250392271/">
-    <img src="assets/icons/linkedin.svg" width="28" height="28" alt="LinkedIn" />
+    <img src="assets/icons/linkedin.svg" width="36" height="36" alt="LinkedIn" />
   </a>
-  &nbsp;&nbsp;&nbsp;
+  &nbsp;&nbsp;
   <a href="mailto:yigitefek4ya@gmail.com">
-    <img src="assets/icons/email.svg" width="28" height="28" alt="Email" />
+    <img src="assets/icons/email.svg" width="36" height="36" alt="Email" />
   </a>
-  &nbsp;&nbsp;&nbsp;
+  &nbsp;&nbsp;
   <a href="https://efeyigit.me">
-    <img src="assets/icons/website.svg" width="28" height="28" alt="Website" />
+    <img src="assets/icons/website.svg" width="36" height="36" alt="Website" />
   </a>
 </p>
