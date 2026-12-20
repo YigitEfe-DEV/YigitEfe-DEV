@@ -3,8 +3,8 @@
 
 <p align="center">
   <img
-    src="assets/samurai-duel.gif"
-    alt="Animated ASCII samurai duel"
+    src="assets/samurai-night.gif"
+    alt="Animated ASCII samurai duel at night: two swordsmen under a full moon, grass and crimson petals in the wind"
     width="760"
   />
 </p>
